@@ -5,7 +5,7 @@ Oriented feature. Implementations should consist of a few instructions from ever
 ***
 ### About Two Pass Assembler
 
-![Link to know more about Two Pass Assembler](http://www.entcengg.com/two-pass-assemblers/)
+![Link to know more about Two Pass Assembler](https://camo.githubusercontent.com/85306bb088ed4a2f01128886b2206a488f476e94/687474703a2f2f692e696d6775722e636f6d2f584977617937672e6a7067)
 
 ## Project Directory Structure and file organization -
 
