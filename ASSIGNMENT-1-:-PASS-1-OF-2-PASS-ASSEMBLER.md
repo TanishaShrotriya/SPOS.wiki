@@ -3,6 +3,9 @@
 Oriented feature. Implementations should consist of a few instructions from every category and few assembler directive.
 
 ***
+### About Two Pass Assembler
+
+![Link to know more about Two Pass Assembler](http://www.entcengg.com/two-pass-assemblers/)
 
 ## Project Directory Structure and file organization -
 
