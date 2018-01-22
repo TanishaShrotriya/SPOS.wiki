@@ -1,6 +1,11 @@
 # PROBLEM STATEMENT : 
-> Design suitable data structure and implement pass-I of a two pass assembler for pseudo-machine in Java using Object Oriented feature. Implementations should consist of a few instructions from every category and few assembler directive.
+> Design suitable data structure and implement pass-I of a two pass assembler for pseudo-machine in Java using Object 
+Oriented feature. Implementations should consist of a few instructions from every category and few assembler directive.
+
+***
+
 ## Project Directory Structure and file organization -
+
 ### 1) Package Pass -
   #### Classes - 
 1.   Literal 
@@ -39,5 +44,9 @@ comparisons with input file.
 
 Based on the errInput file.
 
-
 ***
+
+## References 
+1. Systems Programming and Operating Systems D M Dhamdhere 
+1. https://www.javatpoint.com/
+1. https://www.tutorialspoint.com/index.htm
